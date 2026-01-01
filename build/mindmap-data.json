@@ -1,0 +1,130 @@
+{
+  "id": "root",
+  "title": "Vitamins in Human Body",
+  "summary": "Essential micronutrients required for normal metabolic function, growth, and overall health, typically obtained through diet. They are vital for diverse bodily processes, including energy production, immune defense, and cellular repair, playing a crucial role in preventing various diseases and maintaining overall well-being.",
+  "children": [
+    {
+      "id": "dietary-sources",
+      "title": "Dietary Sources",
+      "summary": "Vitamins are obtained from various food sources including fruits, vegetables, animal products, grains, and fortified foods. Some vitamins can also be synthesized by the body when exposed to sunlight.",
+      "children": [
+        {
+          "id": "fruits-vegetables",
+          "title": "Fruits & Vegetables",
+          "summary": "Rich sources of water-soluble vitamins like Vitamin C and various B vitamins, as well as Vitamin K and some fat-soluble vitamins."
+        },
+        {
+          "id": "meat-dairy",
+          "title": "Meat & Dairy",
+          "summary": "Important sources of B-complex vitamins, Vitamin D (in fortified dairy), and Vitamin B12 which is primarily found in animal products."
+        },
+        {
+          "id": "grains-nuts",
+          "title": "Grains & Nuts",
+          "summary": "Provide B vitamins, Vitamin E, and essential micronutrients important for overall health and metabolic function."
+        },
+        {
+          "id": "sunlight-fortified",
+          "title": "Sunlight & Fortified",
+          "summary": "Vitamin D is synthesized when skin is exposed to sunlight. Many foods are fortified with vitamins to prevent deficiencies."
+        }
+      ]
+    },
+    {
+      "id": "key-bodily-roles",
+      "title": "Key Bodily Roles",
+      "summary": "Vitamins play essential roles in various physiological processes including energy metabolism, immune function, antioxidant protection, and bone health.",
+      "children": [
+        {
+          "id": "antioxidant-protection",
+          "title": "Antioxidant Protection",
+          "summary": "Vitamins C and E act as antioxidants, protecting cells from damage caused by free radicals and oxidative stress."
+        },
+        {
+          "id": "bone-health",
+          "title": "Bone Health",
+          "summary": "Vitamins D and K are crucial for bone formation, calcium absorption, and maintaining bone density."
+        },
+        {
+          "id": "immune-system-support",
+          "title": "Immune System Support",
+          "summary": "Several vitamins, particularly Vitamin C, Vitamin D, and B vitamins, support immune function and help the body fight infections."
+        },
+        {
+          "id": "energy-metabolism",
+          "title": "Energy Metabolism",
+          "summary": "B-complex vitamins are essential coenzymes in energy production pathways, converting food into usable energy."
+        }
+      ]
+    },
+    {
+      "id": "health-impact-balance",
+      "title": "Health Impact & Balance",
+      "summary": "Maintaining adequate vitamin levels is crucial, as both deficiencies (hypovitaminosis) and excesses (hypervitaminoisis) can lead to health problems. These imbalances can manifest in a range of symptoms and conditions, significantly affecting long-term health and quality of life if not addressed.",
+      "children": [
+        {
+          "id": "deficiency",
+          "title": "Deficiency",
+          "summary": "Vitamin deficiencies can cause various health issues including weakened immune system, anemia, bone disorders, and neurological problems."
+        },
+        {
+          "id": "excess",
+          "title": "Excess",
+          "summary": "Excessive intake of certain vitamins, particularly fat-soluble ones, can lead to toxicity and adverse health effects."
+        }
+      ]
+    },
+    {
+      "id": "vitamin-classification",
+      "title": "Vitamin Classification",
+      "summary": "Vitamins are primarily classified based on their solubility in fats or water, which dictates their absorption, storage, and excretion mechanisms in the body. This fundamental distinction influences dietary intake recommendations, potential for toxicity, and how they are utilized by different physiological systems.",
+      "children": [
+        {
+          "id": "water-soluble-vitamins",
+          "title": "Water-Soluble Vitamins",
+          "summary": "These vitamins dissolve in water and are not stored in the body to a significant extent. They need to be consumed regularly as excess amounts are excreted through urine.",
+          "children": [
+            {
+              "id": "vitamin-c",
+              "title": "Vitamin C",
+              "summary": "Essential for collagen synthesis, immune function, and acts as a powerful antioxidant. Found in citrus fruits, berries, and vegetables."
+            },
+            {
+              "id": "b-complex-vitamins",
+              "title": "B-Complex Vitamins",
+              "summary": "A group of eight vitamins (B1, B2, B3, B5, B6, B7, B9, B12) that play vital roles in cell metabolism, energy production, and neurological function."
+            }
+          ]
+        },
+        {
+          "id": "fat-soluble-vitamins",
+          "title": "Fat-Soluble Vitamins",
+          "summary": "These vitamins are absorbed with dietary fats and stored in the body's fatty tissue and liver. They can accumulate and may cause toxicity if consumed in excess.",
+          "children": [
+            {
+              "id": "vitamin-a",
+              "title": "Vitamin A",
+              "summary": "Essential for vision, immune function, reproduction, and cellular communication. Found in liver, fish, dairy, and colorful fruits and vegetables."
+            },
+            {
+              "id": "vitamin-d",
+              "title": "Vitamin D",
+              "summary": "Critical for calcium absorption, bone health, and immune function. Synthesized by the skin when exposed to sunlight and found in fatty fish and fortified foods."
+            },
+            {
+              "id": "vitamin-e",
+              "title": "Vitamin E",
+              "summary": "A potent antioxidant that protects cell membranes from damage. Found in nuts, seeds, and vegetable oils."
+            },
+            {
+              "id": "vitamin-k",
+              "title": "Vitamin K",
+              "summary": "Essential for blood clotting and bone metabolism. Found in leafy green vegetables and some fermented foods."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
+

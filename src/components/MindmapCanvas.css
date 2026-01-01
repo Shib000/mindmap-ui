@@ -1,0 +1,56 @@
+.mindmap-canvas {
+  position: fixed;
+  top: 80px;
+  left: 0;
+  right: 400px;
+  bottom: 0;
+  background-color: #1e293b;
+  cursor: grab;
+  overflow: hidden;
+}
+
+.mindmap-canvas:active {
+  cursor: grabbing;
+}
+
+.mindmap-svg {
+  width: 100%;
+  height: 100%;
+}
+
+.mindmap-content {
+  pointer-events: all;
+}
+
+.node-group {
+  cursor: pointer;
+}
+
+.mindmap-node {
+  transition: all 0.2s;
+}
+
+.mindmap-node:hover {
+  filter: brightness(1.1);
+  transform: scale(1.05);
+}
+
+.mindmap-node.selected {
+  filter: brightness(1.2);
+}
+
+.mindmap-node.hovered {
+  filter: brightness(1.15);
+}
+
+.node-text {
+  pointer-events: none;
+  user-select: none;
+}
+
+.highlighted-line {
+  stroke: #fbbf24 !important;
+  stroke-width: 3 !important;
+}
+
+
